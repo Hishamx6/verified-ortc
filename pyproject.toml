@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verified-ortc"
+version = "0.1.0"
+description = "Formally verified (Pure Lean 4) Optimal Routing Table Constructor (ORTC) for IPv4/IPv6 CIDR, ACLs, and Linux eBPF LPM_TRIE."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "verified-ortc contributors" }]
+keywords = ["cidr", "ipv4", "ipv6", "lpm", "ortc", "routing", "ebpf", "lean4", "formal-verification"]
+
+[project.scripts]
+verified-ortc = "verified_ortc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["verified_ortc*"]

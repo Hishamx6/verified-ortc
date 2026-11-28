@@ -1,0 +1,10 @@
+name = "verified-ortc"
+version = "0.1.0"
+defaultTargets = ["VerifiedORTC", "verified-ortc-oracle"]
+
+[[lean_lib]]
+name = "VerifiedORTC"
+
+[[lean_exe]]
+name = "verified-ortc-oracle"
+root = "Main"
