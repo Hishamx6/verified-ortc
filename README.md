@@ -1,5 +1,9 @@
 # `verified-ortc` — Formally Verified Optimal CIDR / IPv4 / IPv6 Routing Table Compression
 
+[![CI](https://github.com/Hishamx6/verified-ortc/actions/workflows/ci.yml/badge.svg)](https://github.com/Hishamx6/verified-ortc/actions/workflows/ci.yml)
+[![Lean 4](https://img.shields.io/badge/Lean_4-v4.36.0_(Pure,_No_Mathlib)-blue)](https://lean-lang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 **`verified-ortc`** pairs a **complete, zero-`sorry`, zero-Mathlib formal proof in Pure Lean 4** (`Lean 4.36.0`) of the **Optimal Routing Table Constructor (ORTC)** algorithm with a **zero-dependency, production-ready Python IPv4/IPv6 CIDR & ACL compressor** (`verified_ortc`) validated via exhaustive brute-force enumeration and live differential fuzzing against the compiled Lean 4 binary.
 
 ---
