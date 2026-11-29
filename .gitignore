@@ -13,3 +13,5 @@ build/
 venv/
 *.zip
 release/
+verified-fdd/
+verified-net/

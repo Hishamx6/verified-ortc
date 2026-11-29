@@ -9,7 +9,7 @@ description = "Formally verified (Pure Lean 4) Optimal Routing Table Constructor
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "verified-ortc contributors" }]
+authors = [{ name = "Hisham Mahamid (@Hishamx6)" }]
 keywords = ["cidr", "ipv4", "ipv6", "lpm", "ortc", "routing", "ebpf", "lean4", "formal-verification"]
 
 [project.scripts]
